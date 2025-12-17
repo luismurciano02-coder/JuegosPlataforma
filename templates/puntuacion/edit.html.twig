@@ -1,0 +1,13 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Edit Puntuacion{% endblock %}
+
+{% block body %}
+    <h1>Edit Puntuacion</h1>
+
+    {{ include('puntuacion/_form.html.twig', {'button_label': 'Update'}) }}
+
+    <a href="{{ path('app_puntuacion_index') }}">back to list</a>
+
+    {{ include('puntuacion/_delete_form.html.twig') }}
+{% endblock %}

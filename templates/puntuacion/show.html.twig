@@ -1,0 +1,30 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Puntuacion{% endblock %}
+
+{% block body %}
+    <h1>Puntuacion</h1>
+
+    <table class="table">
+        <tbody>
+            <tr>
+                <th>Id</th>
+                <td>{{ puntuacion.id }}</td>
+            </tr>
+            <tr>
+                <th>Valor</th>
+                <td>{{ puntuacion.valor }}</td>
+            </tr>
+            <tr>
+                <th>Fecha</th>
+                <td>{{ puntuacion.fecha ? puntuacion.fecha|date('Y-m-d H:i:s') : '' }}</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <a href="{{ path('app_puntuacion_index') }}">back to list</a>
+
+    <a href="{{ path('app_puntuacion_edit', {'id': puntuacion.id}) }}">edit</a>
+
+    {{ include('puntuacion/_delete_form.html.twig') }}
+{% endblock %}

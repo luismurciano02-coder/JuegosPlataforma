@@ -1,0 +1,11 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}New Puntuacion{% endblock %}
+
+{% block body %}
+    <h1>Create new Puntuacion</h1>
+
+    {{ include('puntuacion/_form.html.twig') }}
+
+    <a href="{{ path('app_puntuacion_index') }}">back to list</a>
+{% endblock %}
